@@ -23,6 +23,7 @@
          width:22px; height:22px; margin-right:6px; font-size:12px; }
   select, input { font:inherit; font-size:16px; width:100%; padding:10px; border:1px solid #ccc; border-radius:10px; background:#fff; }
   .estilos { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .formatos { grid-template-columns:1fr 1fr; margin-top:8px; }
   .estilos button { font:inherit; padding:10px 4px; border:2px solid #ddd; border-radius:10px; background:#fff; cursor:pointer; }
   .estilos button small { display:block; color:#777; font-size:12px; }
   .estilos button.activo { border-color:var(--naranja); background:#fff4ec; font-weight:700; }
@@ -85,6 +86,10 @@
         <button type="button" data-estilo="a" class="activo">A<small>Franja oscura</small></button>
         <button type="button" data-estilo="b">B<small>3 fotos</small></button>
         <button type="button" data-estilo="c">C<small>Tarjeta</small></button>
+      </div>
+      <div class="estilos formatos">
+        <button type="button" data-formato="historia" class="activo">Historia<small>vertical 9:16</small></button>
+        <button type="button" data-formato="cuadrado">Cuadrado<small>publicación</small></button>
       </div>
     </section>
     <section>
