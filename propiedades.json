@@ -137,6 +137,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5683815/inmuebles-departamento-alquileres-5683815-61d92dea-20b3-4498-bd17-20f528b619b2.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5683815/inmuebles-departamento-alquileres-5683815-85ad4ea5-ceaa-43a9-a2f9-aac1f6adc8f0.webp"
   ],
+  "posible_duplicado": "5678109",
   "pagina": "propiedad/5683815-departamento-en-alquiler-en-chateau-carreras-hornero-448.html"
  },
  {
@@ -261,8 +262,8 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5678109/inmuebles-departamento-alquileres-5678109-7e489d72-fc0d-47fe-90b4-17cedb2c275f.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5678109/inmuebles-departamento-alquileres-5678109-ffcca122-0828-4fd2-8a74-11fdb3a0fc18.webp"
   ],
-  "oculta": true,
-  "duplicado_de": "5683815"
+  "posible_duplicado": "5683815",
+  "pagina": "propiedad/5678109-departamento-en-alquiler-en-chateau-carreras-hornero-448.html"
  },
  {
   "id": "5671417",
@@ -1587,6 +1588,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5619041/inmuebles-departamento-alquileres-5619041-4315d00f-b837-43f4-b3c4-0f4a29dd5c69.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5619041/inmuebles-departamento-alquileres-5619041-aa47afd5-5e41-47ba-8592-3a510c31b276.webp"
   ],
+  "posible_duplicado": "5526485",
   "pagina": "propiedad/5619041-departamento-en-venta-en-guemes-fructuoso-ribera-387.html"
  },
  {
@@ -1931,6 +1933,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_galpon/5581271/inmuebles-galpon-venta-5581271-2acd252a-3237-450f-9361-735e1e86e107.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_galpon/5581271/inmuebles-galpon-venta-5581271-a3b972bc-ed9d-4f43-a359-6e10c4cfe6fa.webp"
   ],
+  "posible_duplicado": "5581270",
   "pagina": "propiedad/5581271-galpon-en-venta-en-granja-de-funes-rene-bracamonte-6081.html"
  },
  {
@@ -1999,8 +2002,8 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_casa/5581270/inmuebles-casa-venta-5581270-69ab5a5b-1e20-466e-8157-2a65e44c5f80.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_casa/5581270/inmuebles-casa-venta-5581270-f649c4d8-7d27-45af-bdc5-9d74527080da.webp"
   ],
-  "oculta": true,
-  "duplicado_de": "5581271"
+  "posible_duplicado": "5581271",
+  "pagina": "propiedad/5581270-casa-en-venta-en-granja-de-funes-rene-bracamonte-6081.html"
  },
  {
   "id": "5563003",
@@ -2247,7 +2250,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5526485/inmuebles-departamento-alquileres-5526485-1433fa2e-6338-4cde-903d-febf1e8f65db.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5526485/inmuebles-departamento-alquileres-5526485-4e161a8b-3c47-4885-9fef-0b8396835a1b.webp"
   ],
-  "oculta": true,
-  "duplicado_de": "5619041"
+  "posible_duplicado": "5619041",
+  "pagina": "propiedad/5526485-departamento-en-venta-en-guemes-fructuoso-ribera-387.html"
  }
 ]
