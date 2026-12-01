@@ -22,7 +22,8 @@
   h2 b { background:var(--naranja); color:#fff; border-radius:50%; display:inline-grid; place-items:center;
          width:22px; height:22px; margin-right:6px; font-size:12px; }
   select, input { font:inherit; font-size:16px; width:100%; padding:10px; border:1px solid #ccc; border-radius:10px; background:#fff; }
-  .estilos { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .estilos { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  @media (max-width:420px) { .estilos { grid-template-columns:repeat(2,1fr); } }
   .formatos { grid-template-columns:1fr 1fr; margin-top:8px; }
   .estilos button { font:inherit; padding:10px 4px; border:2px solid #ddd; border-radius:10px; background:#fff; cursor:pointer; }
   .estilos button small { display:block; color:#777; font-size:12px; }
@@ -54,6 +55,11 @@
   #compartir { background:var(--naranja); color:#fff; }
   #descargar { background:var(--carbon); color:#fff; }
   body:not(.listo) .botones button { opacity:.5; pointer-events:none; }
+  .texto { margin-top:22px; text-align:left; max-width:360px; margin-left:auto; margin-right:auto; }
+  #texto { width:100%; font:inherit; font-size:15px; line-height:1.45; padding:10px; border:1px solid #ccc; border-radius:10px; resize:vertical; }
+  #copiar { background:var(--naranja); color:#fff; }
+  #otra { background:#eee; color:#222; }
+  .nota-texto { font-size:13px; color:#666; margin:8px 0 0; }
   details { font-size:14px; }
   summary { cursor:pointer; color:var(--naranja); font-weight:600; margin-top:4px; }
 </style>
@@ -72,11 +78,13 @@
           <label>Tipo<input id="tipo"></label>
           <label class="ancho">Precio<input id="precio"></label>
           <label class="ancho">Barrio / zona<input id="barrio"></label>
+          <label class="ancho">Calle<input id="calle"></label>
           <div class="tres">
             <label>m²<input id="m2" inputmode="numeric"></label>
             <label>Dorm.<input id="dorm" inputmode="numeric"></label>
             <label>Baños<input id="banos" inputmode="numeric"></label>
           </div>
+          <label class="ancho">Lo que lo hace atractivo (separado por comas)<input id="extras"></label>
         </div>
       </details>
     </section>
@@ -86,6 +94,7 @@
         <button type="button" data-estilo="a" class="activo">A<small>Franja oscura</small></button>
         <button type="button" data-estilo="b">B<small>3 fotos</small></button>
         <button type="button" data-estilo="c">C<small>Tarjeta</small></button>
+        <button type="button" data-estilo="d">D<small>Como tus portadas</small></button>
       </div>
       <div class="estilos formatos">
         <button type="button" data-formato="historia" class="activo">Historia<small>vertical 9:16</small></button>
@@ -105,6 +114,15 @@
     <div class="botones">
       <button type="button" id="compartir">Compartir</button>
       <button type="button" id="descargar">Descargar</button>
+    </div>
+    <div class="texto">
+      <h2><b>5</b>Texto para la publicación</h2>
+      <textarea id="texto" rows="13" aria-label="Texto para la publicación"></textarea>
+      <div class="botones">
+        <button type="button" id="copiar">Copiar texto</button>
+        <button type="button" id="otra">Otra versión</button>
+      </div>
+      <p class="nota-texto">Al tocar Compartir el texto se copia solo: en Instagram mantené apretado y Pegar. Sumá la ubicación (el barrio) antes de publicar.</p>
     </div>
   </section>
 </main>
