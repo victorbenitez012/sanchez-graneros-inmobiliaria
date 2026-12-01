@@ -32,7 +32,7 @@ function tarjeta(p, vip) {
     <article class="prop-card${vip ? " es-vip" : ""}" data-id="${esc(p.id)}" tabindex="0">
       <div class="prop-img-wrap">
         <img loading="lazy" src="${esc(p.fotos?.[0] || "")}" alt="${esc(p.titulo)}">
-        ${vip ? `<span class="vip-tag-img">Destacado</span>` : ""}
+        ${vip ? `<span class="vip-tag-img">Destacado</span>` : ""}${cintaEstado(p)}
         <button type="button" class="fav-btn" data-fav-id="${esc(p.id)}" aria-label="Guardar en favoritos">&#9733;</button>
         <div class="prop-marcas">
           ${p.video ? `<span>▶ Video</span>` : ""}

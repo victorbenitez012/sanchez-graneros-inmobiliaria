@@ -49,7 +49,7 @@ function tarjeta(p, destacada) {
     <article class="tarjeta${destacada ? " es-destacada" : ""}" data-id="${esc(p.id)}" tabindex="0">
       <div class="foto">
         <img loading="lazy" src="${esc(p.fotos?.[0] || "")}" alt="${esc(p.titulo)}">
-        <span class="etiqueta ${p.operacion === "Alquiler" ? "alq" : ""}">${esc(p.operacion)}</span>
+        <span class="etiqueta ${p.operacion === "Alquiler" ? "alq" : ""}">${esc(p.operacion)}</span>${cintaEstado(p)}
         <button type="button" class="fav-btn" data-fav-id="${esc(p.id)}" aria-label="Guardar en favoritos">&#9733;</button>
         <span class="marcas">${p.video ? `<span>▶ Video</span>` : ""}${n > 1 ? `<span>📷 ${n}</span>` : ""}</span>
       </div>

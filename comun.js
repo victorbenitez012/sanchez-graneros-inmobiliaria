@@ -55,15 +55,20 @@ function leerCSV(txt) {
 }
 async function cargarPropiedades() {
   if (CONFIG.planillaGoogleCSV) return leerCSV(await (await fetch(CONFIG.planillaGoogleCSV)).text());
-  return (await fetch("propiedades.json", { cache: "no-store" })).json();
+  const l = await (await fetch("propiedades.json", { cache: "no-store" })).json();
+  return l.filter(p => !p.oculta); // ocultas desde el panel
 }
-// Destacados: 1) los que se pongan a mano en config.js; 2) si no, los que él paga más caro en La Voz
-// (Súper destacado, Vidriera, Súper premium); 3) si no hay, los que tienen video y los más nuevos.
+// Cartel sobre la foto si está Reservada / Vendida / Alquilada (se marca en el panel)
+function cintaEstado(p) {
+  return p.estado ? `<span class="cinta-estado">${esc(p.estado)}</span>` : "";
+}
+// Destacados: 1) los marcados ⭐ en el panel o puestos en config.js; 2) después, los que él paga más caro en La Voz
+// (Súper destacado, Vidriera, Súper premium); 3) si no hay ninguno, los que tienen video y los más nuevos.
 const RANGO_PLAN = { super_destacado: 0, vidriera: 1, super_premium: 2 };
 function destacadas(cuantas) {
   let l = props.filter(p => p.destacada || (CONFIG.destacadas || []).includes(String(p.id)));
-  if (!l.length) l = props.filter(p => p.plan in RANGO_PLAN)
-    .sort((a, b) => RANGO_PLAN[a.plan] - RANGO_PLAN[b.plan] || !!b.video - !!a.video); // mismo plan: con video primero
+  l = l.concat(props.filter(p => p.plan in RANGO_PLAN && !l.includes(p))
+    .sort((a, b) => RANGO_PLAN[a.plan] - RANGO_PLAN[b.plan] || !!b.video - !!a.video)); // mismo plan: con video primero
   if (!l.length) l = [...props.filter(p => p.video), ...props.filter(p => !p.video)];
   return l.slice(0, cuantas);
 }

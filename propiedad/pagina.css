@@ -149,3 +149,6 @@ h2 span{color:var(--gris);font-weight:400}
 
 /* Pantallas muy chicas (320 px): botón Volver más compacto */
 @media (max-width:360px){.volver{padding:6px 7px;font-size:.7rem}.marca b{font-size:.82rem}.marca{gap:7px}}
+
+/* Reservada / Vendida / Alquilada */
+.estado-aviso{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:#2E2E2E;color:#fff;font-weight:800;font-size:.8em;letter-spacing:.08em;text-transform:uppercase;border:2px solid #F26500}
