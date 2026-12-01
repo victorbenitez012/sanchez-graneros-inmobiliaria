@@ -261,7 +261,8 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5678109/inmuebles-departamento-alquileres-5678109-7e489d72-fc0d-47fe-90b4-17cedb2c275f.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5678109/inmuebles-departamento-alquileres-5678109-ffcca122-0828-4fd2-8a74-11fdb3a0fc18.webp"
   ],
-  "pagina": "propiedad/5678109-departamento-en-alquiler-en-chateau-carreras-hornero-448.html"
+  "oculta": true,
+  "duplicado_de": "5683815"
  },
  {
   "id": "5671417",
@@ -1171,6 +1172,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5623897/inmuebles-departamento-venta-5623897-abfcb4d6-fe98-45f9-a468-9d8bee686c78.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5623897/inmuebles-departamento-venta-5623897-cd18559c-d199-464b-9f32-9abab7fee6b1.webp"
   ],
+  "posible_duplicado": "5623806",
   "pagina": "propiedad/5623897-departamento-en-venta-en-alberdi-san-jose-de-clazans-280.html"
  },
  {
@@ -1243,6 +1245,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5623806/inmuebles-departamento-venta-5623806-9bea139b-ec6e-4d9f-aa37-2166f41c7b05.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5623806/inmuebles-departamento-venta-5623806-6ff14d2c-ef2f-4fc4-aa12-d0553dc5b139.webp"
   ],
+  "posible_duplicado": "5623897",
   "pagina": "propiedad/5623806-departamento-en-venta-en-alberdi-san-jose-de-calazans-280.html"
  },
  {
@@ -1996,7 +1999,8 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_casa/5581270/inmuebles-casa-venta-5581270-69ab5a5b-1e20-466e-8157-2a65e44c5f80.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_casa/5581270/inmuebles-casa-venta-5581270-f649c4d8-7d27-45af-bdc5-9d74527080da.webp"
   ],
-  "pagina": "propiedad/5581270-casa-en-venta-en-granja-de-funes-rene-bracamonte-6081.html"
+  "oculta": true,
+  "duplicado_de": "5581271"
  },
  {
   "id": "5563003",
@@ -2243,6 +2247,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5526485/inmuebles-departamento-alquileres-5526485-1433fa2e-6338-4cde-903d-febf1e8f65db.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5526485/inmuebles-departamento-alquileres-5526485-4e161a8b-3c47-4885-9fef-0b8396835a1b.webp"
   ],
-  "pagina": "propiedad/5526485-departamento-en-venta-en-guemes-fructuoso-ribera-387.html"
+  "oculta": true,
+  "duplicado_de": "5619041"
  }
 ]
