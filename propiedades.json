@@ -1,5 +1,41 @@
 [
  {
+  "id": "5683877",
+  "titulo": "Balcarce 507-1 habit-cocina/semi integrada",
+  "operacion": "Alquiler",
+  "tipo": "Departamento",
+  "barrio": "Nueva Córdoba, Córdoba",
+  "precio": "$ 680.000 / mes",
+  "dormitorios": 1,
+  "banos": 1,
+  "m2": 40,
+  "descripcion": "Se ofrecen alquilar departamento pleno nueva Córdoba, Balcarce 507 piso 8, el departamento cuenta con\n-1 habitación con Placard\n-Living comedor\n-Cocina semi integrada/conexión lavarropas\n-Baño completo\nRequisitos y condiciones\nAlquiler $680,000\nExpensas $140.000\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato el 5% del total ($816.000) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
+  "detalles": [
+   "Superficie Total m2: 40",
+   "Cantidad de Dormitorios: 1 Dormitorio",
+   "Cantidad de Baños: 1 Baño"
+  ],
+  "fotos": [
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/6d88f6dfcb6488d4.webp",
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/edd92077ed7f3882.webp",
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/485531612fe17ab0.webp"
+  ],
+  "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5683877/balcarce-507-1-habit-cocinasemi-integrada",
+  "calle": "",
+  "lat": -31.424771,
+  "lng": -64.178445,
+  "video": "",
+  "destacada": false,
+  "plan": "super_premium",
+  "parcial": true,
+  "fotos_lavoz": [
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5683877/inmuebles-departamento-alquileres-5683877-d05e3010-7ee6-4e31-ba56-5c3b30937855.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5683877/inmuebles-departamento-alquileres-5683877-ebb248be-f9a4-478c-8e1a-d4f0962aa438.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5683877/inmuebles-departamento-alquileres-5683877-eed007a0-d755-4c33-bb12-508f42a9f7a6.webp"
+  ],
+  "pagina": "propiedad/5683877-departamento-en-alquiler-en-nueva-cordoba.html"
+ },
+ {
   "id": "5683876",
   "titulo": "Ituzaingó 1066, 1 habit, gran balc.frente. a metros de plaza España",
   "operacion": "Alquiler",
