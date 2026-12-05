@@ -1,5 +1,41 @@
 [
  {
+  "id": "5685938",
+  "titulo": "Bv Illia 71- 1 habitación-Coc/semi integra",
+  "operacion": "Alquiler",
+  "tipo": "Departamento",
+  "barrio": "Nueva Córdoba, Córdoba",
+  "precio": "$ 600.000 / mes",
+  "dormitorios": 1,
+  "banos": 1,
+  "m2": 45,
+  "descripcion": "SANCHEZ GRANEROS INMOBILIARIA\nOfrece en alquiler departamento pleno nueva Córdoba, Bv Illia 71 a metros de Parió Olmos, el departamento cuenta con\n-1 habitación con Placard\n-Living comedor\n-Cocina semi integrada/conexión lavarropas\n-Baño completo\nRequisitos y condiciones\nAlquiler $600,000\nExpensas $130.000\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato el 5% del total ($720.000) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
+  "detalles": [
+   "Superficie Total m2: 45",
+   "Cantidad de Dormitorios: 1 Dormitorio",
+   "Cantidad de Baños: 1 Baño"
+  ],
+  "fotos": [
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/0cc37e34dafb2504.webp",
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/b064eb69d089e2cc.webp",
+   "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/fotos/lavoz/77af1c5c92d8b966.webp"
+  ],
+  "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5685938/bv-illia-71-1-habitacion-cocsemi-integra",
+  "calle": "",
+  "lat": -31.420801,
+  "lng": -64.185098,
+  "video": "",
+  "destacada": false,
+  "plan": "premium",
+  "parcial": true,
+  "fotos_lavoz": [
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5685938/inmuebles-departamento-alquileres-5685938-fdcf7a0f-d57f-4b6c-82d1-35da75a2569e.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5685938/inmuebles-departamento-alquileres-5685938-4a2af0db-8959-451a-9eea-7d8c8474c401.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5685938/inmuebles-departamento-alquileres-5685938-54881eae-c86f-471a-85d0-ced3cedc089f.webp"
+  ],
+  "pagina": "propiedad/5685938-departamento-en-alquiler-en-nueva-cordoba.html"
+ },
+ {
   "id": "5683877",
   "titulo": "Balcarce 507-1 habit-cocina/semi integrada",
   "operacion": "Alquiler",
