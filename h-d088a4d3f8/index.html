@@ -60,6 +60,7 @@
   #copiar { background:var(--naranja); color:#fff; }
   #otra { background:#eee; color:#222; }
   .nota-texto { font-size:13px; color:#666; margin:8px 0 0; }
+  .ver-titulo { font-size:13px; color:#666; margin:12px 0 0; }
   details { font-size:14px; }
   summary { cursor:pointer; color:var(--naranja); font-weight:600; margin-top:4px; }
 </style>
@@ -99,6 +100,11 @@
       <div class="estilos formatos">
         <button type="button" data-formato="historia" class="activo">Historia<small>vertical 9:16</small></button>
         <button type="button" data-formato="cuadrado">Cuadrado<small>publicación</small></button>
+      </div>
+      <p class="ver-titulo">Qué se ve en la imagen (tocá para apagar)</p>
+      <div class="estilos formatos">
+        <button type="button" data-ver="verPrecio" class="activo" aria-pressed="true">Precio<small>✓ se ve</small></button>
+        <button type="button" data-ver="verTexto" class="activo" aria-pressed="true">Texto<small>✓ se ve</small></button>
       </div>
     </section>
     <section>
