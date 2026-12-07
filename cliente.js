@@ -13,6 +13,7 @@ async function cargar() {
   const d = destacadas(6);
   $("#destacados").hidden = !d.length;
   $("#vip-grid").innerHTML = d.map(p => tarjeta(p, true)).join("");
+  if (!props.some(valor)) sinPrecios();
   mostrar();
   actualizarFavsUI();
   abrirDesdeURL();
@@ -55,7 +56,7 @@ function filtrar() {
     (!filtro.operacion || p.operacion === filtro.operacion) &&
     (!filtro.tipo || p.tipo === filtro.tipo) &&
     (!t || norm(`${p.titulo} ${p.barrio} ${p.calle} ${p.descripcion} ${p.tipo}`).includes(t)));
-  if (filtro.orden === "menor") lista.sort((a, b) => valor(a) - valor(b));
+  if (filtro.orden === "menor") lista.sort((a, b) => (valor(a) || Infinity) - (valor(b) || Infinity) || 0); // sin precio: al final
   if (filtro.orden === "mayor") lista.sort((a, b) => valor(b) - valor(a));
   return lista;
 }

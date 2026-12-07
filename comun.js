@@ -7,6 +7,11 @@ const norm = t => String(t ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ
 const valor = p => parseInt(String(p.precio).replace(/\D/g, "")) || 0;
 const linkWA = texto => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(texto)}`;
 let props = [];
+// Precios apagados en toda la web: no se ofrece filtrar ni ordenar por precio
+function sinPrecios() {
+  const f = $("#f-precio"); if (f) f.hidden = true;
+  const o = $("#orden"); if (o) o.hidden = true;
+}
 
 // ---------- Ubicación, video y página propia ----------
 const lugarTexto = p => [p.calle, p.barrio].filter(Boolean).join(", ");

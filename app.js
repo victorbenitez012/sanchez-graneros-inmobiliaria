@@ -18,6 +18,7 @@ async function cargar() {
   const d = destacadas(6);
   $("#destacados").hidden = !d.length;
   $("#grilla-destacadas").innerHTML = d.map(p => tarjeta(p, true)).join("");
+  if (!props.some(valor)) sinPrecios();
   mostrar();
   abrirDesdeURL();
 }
@@ -30,7 +31,7 @@ function filtrar() {
     (!filtro.tipo || p.tipo === filtro.tipo) &&
     (!pOp || (p.operacion === pOp && valor(p) >= +pMin && (!pMax || valor(p) <= +pMax))) &&
     (!t || norm(`${p.titulo} ${p.barrio} ${p.calle} ${p.descripcion} ${p.tipo}`).includes(t)));
-  if (filtro.orden === "menor") lista.sort((a, b) => valor(a) - valor(b));
+  if (filtro.orden === "menor") lista.sort((a, b) => (valor(a) || Infinity) - (valor(b) || Infinity) || 0); // sin precio: al final
   if (filtro.orden === "mayor") lista.sort((a, b) => valor(b) - valor(a));
   return lista;
 }
