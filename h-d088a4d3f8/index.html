@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-base="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +13,8 @@
   header { background:var(--carbon); color:#fff; display:flex; align-items:center; gap:12px; padding:10px 16px;
            border-bottom:4px solid var(--naranja); position:sticky; top:0; z-index:5; }
   header img { height:34px; }
+  .volver { margin-left:auto; color:#fff; text-decoration:none; border:1px solid #fff6; border-radius:10px; padding:8px 12px; white-space:nowrap; }
+  .volver[hidden] { display:none; }
   header h1 { font-size:17px; margin:0; font-weight:600; }
   main { max-width:1050px; margin:0 auto; padding:14px; display:grid; gap:16px; }
   @media (min-width:860px) { main { grid-template-columns: 1fr 400px; align-items:start; }
@@ -49,6 +51,7 @@
   .vista { text-align:center; }
   #marco { position:relative; }
   canvas { width:100%; max-width:360px; height:auto; border-radius:12px; box-shadow:0 4px 18px #0003; background:#ddd; }
+  #vacio[hidden] { display:none !important; }
   #vacio { position:absolute; inset:0; display:grid; place-items:center; color:#666; padding:20px; }
   .botones { display:grid; grid-template-columns:1fr 1fr; gap:8px; max-width:360px; margin:12px auto 0; }
   .botones button { font:inherit; font-weight:700; padding:14px; border-radius:12px; border:0; cursor:pointer; }
@@ -60,18 +63,20 @@
   #copiar { background:var(--naranja); color:#fff; }
   #otra { background:#eee; color:#222; }
   .nota-texto { font-size:13px; color:#666; margin:8px 0 0; }
+  #no-esta { background:#fff4ec; border:1px solid var(--naranja); border-radius:10px; padding:10px; margin:10px 0 0; font-size:14px; }
   .ver-titulo { font-size:13px; color:#666; margin:12px 0 0; }
   details { font-size:14px; }
   summary { cursor:pointer; color:var(--naranja); font-weight:600; margin-top:4px; }
 </style>
 </head>
 <body>
-<header><img src="../img/logo.png" alt=""><h1>Imágenes para historias</h1></header>
+<header><img src="../img/logo.png" alt=""><h1>Imágenes para historias</h1><a class="volver" href="/" hidden>← Panel</a></header>
 <main>
   <div style="display:grid;gap:16px">
     <section>
       <h2><b>1</b>Aviso</h2>
       <select id="aviso" aria-label="Aviso"></select>
+      <p id="no-esta" hidden>Esa propiedad todavía no está en la web. Si la guardaste recién, esperá 1 o 2 minutos y recargá.</p>
       <details>
         <summary>Cambiar textos</summary>
         <div id="datos" style="margin-top:10px">
