@@ -20,6 +20,7 @@ async function cargar() {
   $("#grilla-destacadas").innerHTML = d.map(p => tarjeta(p, true)).join("");
   if (!props.some(valor)) sinPrecios();
   mostrar();
+  volverAlLugar();
   abrirDesdeURL();
 }
 
@@ -66,14 +67,14 @@ function tarjeta(p, destacada) {
 function mostrar() {
   const lista = filtrar();
   $("#vacio").hidden = lista.length > 0;
-  const grilla = l => `<div class="grilla">${l.map(p => tarjeta(p)).join("")}</div>`;
+  const grilla = (l, n, grupo) => listaCorta("grilla", l, tarjeta, n, grupo);
   if (filtro.vista === "separadas" && !filtro.operacion) {
     $("#grilla").innerHTML = [["Venta", "En venta"], ["Alquiler", "En alquiler"]].map(([op, tit]) => {
       const l = lista.filter(p => p.operacion === op);
-      return l.length ? `<h3 class="subtitulo">${tit} <span>(${l.length})</span></h3>${grilla(l)}` : "";
+      return l.length ? `<h3 class="subtitulo">${tit} <span>(${l.length})</span></h3>${grilla(l, 5, op === "Venta" ? " en venta" : " en alquiler")}` : "";
     }).join("");
   } else {
-    $("#grilla").innerHTML = grilla(lista);
+    $("#grilla").innerHTML = grilla(lista, 10);
   }
   actualizarFavsUI();
 }

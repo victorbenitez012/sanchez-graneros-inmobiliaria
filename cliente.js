@@ -16,6 +16,7 @@ async function cargar() {
   if (!props.some(valor)) sinPrecios();
   mostrar();
   actualizarFavsUI();
+  volverAlLugar();
   abrirDesdeURL();
 }
 
@@ -68,14 +69,14 @@ function mostrar() {
   $("#texto-estado").textContent = lista.length
     ? `${lista.length} propiedad${lista.length > 1 ? "es" : ""}${hayFiltro ? " encontradas" : " publicadas"}`
     : "Sin resultados";
-  const grilla = l => `<div class="propiedades-grid">${l.map(p => tarjeta(p)).join("")}</div>`;
+  const grilla = (l, n, grupo) => listaCorta("propiedades-grid", l, tarjeta, n, grupo);
   if (!filtro.operacion && filtro.orden === "nuevas") {
     $("#propiedades-grid").innerHTML = [["Venta", "En venta"], ["Alquiler", "En alquiler"]].map(([op, tit]) => {
       const l = lista.filter(p => p.operacion === op);
-      return l.length ? `<h3 class="subtitulo">${tit} <span>(${l.length})</span></h3>${grilla(l)}` : "";
+      return l.length ? `<h3 class="subtitulo">${tit} <span>(${l.length})</span></h3>${grilla(l, 5, op === "Venta" ? " en venta" : " en alquiler")}` : "";
     }).join("");
   } else {
-    $("#propiedades-grid").innerHTML = grilla(lista);
+    $("#propiedades-grid").innerHTML = grilla(lista, 10);
   }
   actualizarFavsUI();
 }

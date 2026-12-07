@@ -226,3 +226,13 @@ html{-webkit-text-size-adjust:100%}
 
 /* Cartel Reservada / Vendida / Alquilada (se marca en el panel) */
 .cinta-estado{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:2;text-align:center;background:rgba(46,46,46,.88);color:#fff;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;padding:7px 4px;border-top:3px solid #F26500;border-bottom:3px solid #F26500;pointer-events:none}
+
+/* "Ver más": en el celular se ven las primeras (5 por grupo o 10 si es una sola lista) */
+.ver-mas{display:none}
+@media (max-width:720px){
+  .corta-5.corta>:nth-child(n+6),.corta-10.corta>:nth-child(n+11){display:none}
+  .ver-mas{display:block;width:100%;margin-top:18px;padding:14px;font:inherit;font-weight:700;cursor:pointer;background:#fff;color:var(--azul);border:2px solid var(--dorado);border-radius:10px}
+}
+.ver-mas+.subtitulo{margin-top:44px}
+/* Datos de Contacto: uno por renglón, así el mail no se corta (.datos también es la ficha) */
+#datos{grid-template-columns:minmax(0,1fr);margin-bottom:20px}

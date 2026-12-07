@@ -13,6 +13,39 @@ function sinPrecios() {
   const o = $("#orden"); if (o) o.hidden = true;
 }
 
+// ---------- "Ver más" (solo celular, lo decide el CSS): se ven las primeras y el resto al tocar el botón ----------
+// Lo que ya abrió se recuerda en la pestaña: al volver de una propiedad la lista sigue abierta en el mismo lugar.
+let abiertas = new Set();
+try { abiertas = new Set(JSON.parse(sessionStorage.getItem("vermas")) || []); } catch (_) {}
+function listaCorta(clase, l, tarjeta, n, grupo = "") {
+  const { vista, ...f } = filtro, clave = JSON.stringify([f, grupo]);
+  const corta = l.length > n && !abiertas.has(clave);
+  return `<div class="${clase}${corta ? " corta corta-" + n : ""}">${l.map(p => tarjeta(p)).join("")}</div>` +
+    (corta ? `<button type="button" class="ver-mas" data-vermas="${esc(clave)}" data-n="${n}">Ver ${l.length - n} más${grupo}</button>` : "");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-vermas]"); if (!b) return;
+  const g = b.previousElementSibling;
+  abiertas.add(b.dataset.vermas);
+  try { sessionStorage.setItem("vermas", JSON.stringify([...abiertas])); } catch (_) {}
+  g.classList.remove("corta");
+  g.children[+b.dataset.n]?.focus({ preventScroll: true });
+  b.remove();
+});
+
+// Al volver de una propiedad, quedar donde estaba: la lista se arma después de cargar y el navegador solo no siempre acierta.
+// (Si la página vuelve "congelada" de la memoria, como suele hacer el iPhone, esto no corre: ya está en su lugar.)
+const clavePos = "pos" + location.pathname + location.search;
+const volviendo = performance.getEntriesByType("navigation")[0]?.type === "back_forward";
+if (volviendo) history.scrollRestoration = "manual";
+addEventListener("pagehide", () => { try { sessionStorage.setItem(clavePos, Math.round(scrollY)); } catch (_) {} });
+function volverAlLugar() {
+  if (!volviendo) return;
+  try { scrollTo({ top: +sessionStorage.getItem(clavePos) || 0, behavior: "instant" }); } catch (_) {}
+  const soltar = () => setTimeout(() => history.scrollRestoration = "auto", 300);
+  if (document.readyState === "complete") soltar(); else addEventListener("load", soltar);
+}
+
 // ---------- Ubicación, video y página propia ----------
 const lugarTexto = p => [p.calle, p.barrio].filter(Boolean).join(", ");
 function consultaMapa(p) {
