@@ -7,7 +7,7 @@ const CONFIG = {
   subtitulo: "Inmobiliaria",
   ciudad: "Córdoba, Argentina",
   // Dirección de la web (cambiarla cuando tenga dominio propio, ej: "https://www.sanchezgraneros.com.ar/")
-  sitio: "https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/",
+  sitio: "https://sanchezgraneros.com.ar/",
   matricula: "Corredor Público Inmobiliario · Matrícula Profesional CPI N.º 8159",
   direccion: "",                 // ej: "Av. Colón 1234, Córdoba"
   horario: "",                   // ej: "Lunes a viernes de 9 a 18 h"

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://victorbenitez012.github.io/sanchez-graneros-inmobiliaria/sitemap.xml
+Sitemap: https://sanchezgraneros.com.ar/sitemap.xml
