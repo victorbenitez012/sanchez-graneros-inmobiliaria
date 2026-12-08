@@ -223,6 +223,5 @@ $("#enviar-mail").addEventListener("click", e => {
 
 conectarFicha();
 conectarFavoritos();
-conectarSelectorDiseno(() => document.body.dataset.diseno);
 armarDatos();
 cargar();

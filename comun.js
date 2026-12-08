@@ -264,24 +264,6 @@ function conectarFavoritos() {
   document.addEventListener("keydown", e => { if (e.key === "Escape") $("#modal-favoritos").classList.remove("abierto"); });
 }
 
-// ---------- Selector de diseño (solo mientras el cliente elige) ----------
-// Diseños 1-2 viven en index.html (?d=1..2); 3 y 4 en diseno4.html (?d=3 = el del cliente que abre directo en grande)
-function conectarSelectorDiseno(actual) {
-  const sel = $("#selector-diseno"); if (!sel) return;
-  sel.innerHTML = [1, 2, 3, 4].map(n => `<button data-d="${n}" class="${String(n) === String(actual()) ? "activa" : ""}">Diseño ${n}</button>`).join("");
-  sel.addEventListener("click", e => {
-    const b = e.target.closest("button"); if (!b) return;
-    const d = b.dataset.d;
-    try { localStorage.setItem("diseno", d); } catch (_) {}
-    const enIndex = !/diseno4\.html$/.test(location.pathname);
-    if (d === "3" || d === "4") { location.href = "diseno4.html" + (d === "3" ? "?d=3" : ""); return; }
-    if (!enIndex) { location.href = "index.html?d=" + d; return; }
-    document.body.dataset.diseno = d;
-    history.replaceState(null, "", "?d=" + d);
-    sel.querySelectorAll("button").forEach(x => x.classList.toggle("activa", x === b));
-  });
-}
-
 // Descripción de La Voz: una línea por párrafo y "• " o "- " en las viñetas → párrafos, subtítulos y listas
 function descripcionHTML(txt) {
   const out = [], lista = [];

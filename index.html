@@ -16,20 +16,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilos.css?v=17">
-<link rel="stylesheet" href="disenos.css?v=14">
+<link rel="stylesheet" href="disenos.css?v=15">
 </head>
-<body>
-<script>
-// Diseño (1 o 2 acá; el 3 y el 4 están en diseno4.html): se aplica antes de dibujar para que no "parpadee"
-(function () {
-  var q = new URLSearchParams(location.search).get("d"), g = null;
-  try { g = localStorage.getItem("diseno"); } catch (e) {}
-  var d = q || g;
-  if (d === "3" || d === "4") { location.replace("diseno4.html" + (d === "3" ? "?d=3" : "") + location.hash); return; }
-  document.body.dataset.diseno = /^[12]$/.test(q || "") ? q : (/^[12]$/.test(g || "") ? g : "1");
-})();
-</script>
-<div class="aviso-demo">Versión de muestra · elegí el diseño: <span class="selector-diseno" id="selector-diseno"></span></div>
+<body data-diseno="1">
 
 <header class="barra">
   <a href="#inicio" class="marca"><span class="logo"><img src="img/logo.png" alt=""></span><span><b id="nombre"></b><small id="subtitulo"></small></span></a>
