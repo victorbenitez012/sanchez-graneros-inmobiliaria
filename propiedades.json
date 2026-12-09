@@ -11,9 +11,16 @@
   "m2": 45,
   "descripcion": "SANCHEZ GRANEROS INMOBILIARIA\nOfrece en alquiler departamento pleno nueva Córdoba, Bv Illia 71 a metros de Parió Olmos, el departamento cuenta con\n-1 habitación con Placard\n-Living comedor\n-Cocina semi integrada/conexión lavarropas\n-Baño completo\nRequisitos y condiciones\nAlquiler a consultar\nExpensas a consultar\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato el 5% del total (a consultar) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 45",
+   "Antigüedad: 25 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Cantidad de Plantas: 1 Planta",
+   "Condición de Inmueble: Excelente",
+   "Orientación: Contrafrente",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/0cc37e34dafb2504.webp",
@@ -57,9 +64,16 @@
   "m2": 40,
   "descripcion": "Se ofrecen alquilar departamento pleno nueva Córdoba, Balcarce 507 piso 8, el departamento cuenta con\n-1 habitación con Placard\n-Living comedor\n-Cocina semi integrada/conexión lavarropas\n-Baño completo\nRequisitos y condiciones\nAlquiler a consultar\nExpensas a consultar\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato el 5% del total (a consultar) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 40",
+   "Antigüedad: 15 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Cantidad de Plantas: 1 Planta",
+   "Condición de Inmueble: Excelente",
+   "Piso Número: 8",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/6d88f6dfcb6488d4.webp",
@@ -97,9 +111,19 @@
   "m2": 65,
   "descripcion": "Se ofrece en alquiler departamento de 1 habitacion con Placard, living cocina comedor, baño completo, conexión a lavarropas, y un amplio balcón, con una excelente ubicación, a metros de avenida ambrosio Olmos y Plaza España\nRequisitos y condiciones\nAlquiler a consultar\nExpensas a consultar\nActualización trimestral por ipc\nImpuestos y servicios , a cargo de inquilino\nContrato por 2 años\nCosto del contrato, 5% del total (a consultar)pagadero hasta en 2 veces\nSin mes de depósito\nGarantías\nOpción 1\nUna garantía propietaria + recibos sueldos\nOpción 2:\n4 recibos de sueldos\nEn ambos casos los recibos de sueldos superiores al a consultar y con más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 65",
+   "Antigüedad: 20 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Cantidad de Plantas: 1 Planta",
+   "Condición de Inmueble: Excelente",
+   "Departamentos por Piso: 3",
+   "Cantidad por Pisos: 7",
+   "Orientación: Frente",
+   "Piso Número: 3",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/4356bb1adb34e839.webp",
@@ -157,6 +181,7 @@
    "Condición de Inmueble: Excelente",
    "Piso Número: 1",
    "Cobertura Cocheras: Semicubierta",
+   "Propiedad Ocupada: No",
    "Tipo de Barrio: Abierto",
    "Zona: Norte"
   ],
