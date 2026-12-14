@@ -1,5 +1,47 @@
 [
  {
+  "id": "5688172",
+  "titulo": "Rondeau 641-1habt-coc/separada-patio",
+  "operacion": "Alquiler",
+  "tipo": "Departamento",
+  "barrio": "Nueva Córdoba, Córdoba",
+  "precio": "Consultar precio",
+  "dormitorios": 1,
+  "banos": 1,
+  "m2": 45,
+  "descripcion": "Se ofrecen alquiler departamento nueva Córdoba, Rondeau 641, piso 1, con patio y conexión a lavarropas el departamento cuenta con\n-1 habitación con Placard\n-Living comeror\n-Cocina separada, conexión lavarropas\n-patio\n-Baño completo\nRequisitos y condiciones\nAlquiler a consultar\nExpensas a consultar\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nactualización trimestral por ipc\nCosto del contrato el 5% del total (a consultar) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
+  "detalles": [
+   "Superficie Total m2: 45",
+   "Cantidad de Dormitorios: 1 Dormitorio",
+   "Cantidad de Baños: 1 Baño"
+  ],
+  "fotos": [
+   "https://sanchezgraneros.com.ar/fotos/lavoz/7392569dc00ce062.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/3e719fdb9a7befc0.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/19ccf2d7bfc5b794.webp"
+  ],
+  "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5688172/rondeau-641-1habt-cocseparada-patio",
+  "calle": "",
+  "lat": -31.424583,
+  "lng": -64.177903,
+  "video": "",
+  "destacada": false,
+  "plan": "premium",
+  "parcial": true,
+  "revisar": [
+   "aviso nuevo, faltan fotos"
+  ],
+  "fotos_lavoz": [
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-941150c0-f9de-43de-bdbf-8941ecb39e8c.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-cee61b4a-47cb-4002-9a79-a3da45b39ccc.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-a7ceac9e-9bce-4ffe-b142-922429256131.webp"
+  ],
+  "video_lavoz": "",
+  "sin_precio": true,
+  "sin_montos": true,
+  "pagina": "propiedad/5688172-departamento-en-alquiler-en-nueva-cordoba.html"
+ },
+ {
   "id": "5687673",
   "titulo": "Balcarce 354-1habt-balcon-impecable",
   "operacion": "Alquiler",
