@@ -1,5 +1,47 @@
 [
  {
+  "id": "5688362",
+  "titulo": "San Lorenzo 284, 2 habitaciónes-balcón",
+  "operacion": "Alquiler",
+  "tipo": "Departamento",
+  "barrio": "Nueva Córdoba, Córdoba",
+  "precio": "Consultar precio",
+  "dormitorios": 2,
+  "banos": 1,
+  "m2": 60,
+  "descripcion": "SANCHEZ GRANEROS INMOBILIARIA\nofrece en alquiler un amplio departamento de 2 habitaciones , balcón, piso 7, contrafrente, ubicado sobre calle San Lorenzo, entre Chacabuco e Ituzaingó (encontrará los requisitos al final de la descripción)\nDescripción\n. 2 Habitaciones c/ Placard e interiores\n. Cocina semi integrada\n. Living comedor\n.1 Baño completo\n. balcón\n. Conexión a lavarropas\nCondiciones y requisitos\nAlquiler a consultar\nExp a consultar\nActualización trimestral por IPC\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato 5% del total (a consultar)en pagadero hasta en dos veces\nGarantías\nOpción 1:\ngarantía propietaria más dos recibos de sueldos\nOpción 2:\n4 recibos de sueldo\nEn ambos casos los recibos deben superar el millón y contar con más de un año de antigüedad",
+  "detalles": [
+   "Superficie Total m2: 60",
+   "Cantidad de Dormitorios: 2 Dormitorios",
+   "Cantidad de Baños: 1 Baño"
+  ],
+  "fotos": [
+   "https://sanchezgraneros.com.ar/fotos/lavoz/d36e1aaecdcb4dd8.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/9e45a7842f1ddc8f.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/9b3a5f3ab6f2daae.webp"
+  ],
+  "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5688362/san-lorenzo-284-2-habitaciones-balcon",
+  "calle": "",
+  "lat": -31.424147,
+  "lng": -64.184151,
+  "video": "",
+  "destacada": false,
+  "plan": "premium",
+  "parcial": true,
+  "revisar": [
+   "aviso nuevo, faltan fotos"
+  ],
+  "fotos_lavoz": [
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-0df195af-0e46-45bf-8bc7-450cea2899bf.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-a4cd9b5b-7b72-400e-8fd8-3c95e96f4741.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-703bdb7e-afc0-4820-83af-acfb64cba684.webp"
+  ],
+  "video_lavoz": "",
+  "sin_precio": true,
+  "sin_montos": true,
+  "pagina": "propiedad/5688362-departamento-en-alquiler-en-nueva-cordoba.html"
+ },
+ {
   "id": "5688172",
   "titulo": "Rondeau 641-1habt-coc/separada-patio",
   "operacion": "Alquiler",
