@@ -11,35 +11,52 @@
   "m2": 60,
   "descripcion": "SANCHEZ GRANEROS INMOBILIARIA\nofrece en alquiler un amplio departamento de 2 habitaciones , balcón, piso 7, contrafrente, ubicado sobre calle San Lorenzo, entre Chacabuco e Ituzaingó (encontrará los requisitos al final de la descripción)\nDescripción\n. 2 Habitaciones c/ Placard e interiores\n. Cocina semi integrada\n. Living comedor\n.1 Baño completo\n. balcón\n. Conexión a lavarropas\nCondiciones y requisitos\nAlquiler a consultar\nExp a consultar\nActualización trimestral por IPC\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato 5% del total (a consultar)en pagadero hasta en dos veces\nGarantías\nOpción 1:\ngarantía propietaria más dos recibos de sueldos\nOpción 2:\n4 recibos de sueldo\nEn ambos casos los recibos deben superar el millón y contar con más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 60",
+   "Antigüedad: 15 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 2 Dormitorios",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Cantidad de Plantas: 1 Planta",
+   "Condición de Inmueble: Excelente",
+   "Piso Número: 7",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/d36e1aaecdcb4dd8.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/9e45a7842f1ddc8f.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/9b3a5f3ab6f2daae.webp"
+   "https://sanchezgraneros.com.ar/fotos/lavoz/9b3a5f3ab6f2daae.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/1e35b3fb4aca8ee5.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/8c8ca1e5a392e8f0.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/cd8b992d2a7d2bf6.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/97c13b5fe7224a3e.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/5e0027d3f9faed35.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/62303f1ff7d3d004.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/4abe95e0abeeab0d.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/a985094ed7e9ee9a.webp"
   ],
   "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5688362/san-lorenzo-284-2-habitaciones-balcon",
-  "calle": "",
+  "calle": "San Lorenzo 284",
   "lat": -31.424147,
   "lng": -64.184151,
   "video": "",
   "destacada": false,
   "plan": "premium",
-  "parcial": true,
-  "revisar": [
-   "aviso nuevo, faltan fotos"
-  ],
   "fotos_lavoz": [
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-0df195af-0e46-45bf-8bc7-450cea2899bf.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-a4cd9b5b-7b72-400e-8fd8-3c95e96f4741.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-703bdb7e-afc0-4820-83af-acfb64cba684.webp"
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-703bdb7e-afc0-4820-83af-acfb64cba684.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-ca9424a2-2d80-491c-9e00-e6410284ca62.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-98f99e87-7383-4a55-aa6c-a589bb0cb687.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-d97f22b1-7d20-4e05-b03c-20afeced841d.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-cee17c2c-6c33-40ac-9b71-7c6cc682b4c4.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-27c14828-6cc2-4471-ab2b-33c7dac41fc0.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-54c73f03-081e-4e74-81ea-60695fc763b6.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-072b3433-3906-418f-baf8-43ce7a027f92.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688362/inmuebles-departamento-alquileres-5688362-2c04ab14-562d-4dfa-9f42-a9b6a0511f54.webp"
   ],
   "video_lavoz": "",
   "sin_precio": true,
   "sin_montos": true,
-  "pagina": "propiedad/5688362-departamento-en-alquiler-en-nueva-cordoba.html"
+  "pagina": "propiedad/5688362-departamento-en-alquiler-en-nueva-cordoba-san-lorenzo-284.html"
  },
  {
   "id": "5688172",
@@ -53,35 +70,54 @@
   "m2": 45,
   "descripcion": "Se ofrecen alquiler departamento nueva Córdoba, Rondeau 641, piso 1, con patio y conexión a lavarropas el departamento cuenta con\n-1 habitación con Placard\n-Living comeror\n-Cocina separada, conexión lavarropas\n-patio\n-Baño completo\nRequisitos y condiciones\nAlquiler a consultar\nExpensas a consultar\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nactualización trimestral por ipc\nCosto del contrato el 5% del total (a consultar) pagadero acta en dos veces\nSin mes de depósito\nGarantías\nOpción 1\nGarantía propietaria más recibo de sueldo\nOpción 2\n4 recibos de sueldo\nLos recibos deben superar el millon y tener más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 45",
+   "Antigüedad: 25 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Condición de Inmueble: Excelente",
+   "Orientación: Frente",
+   "Piso Número: 1",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/7392569dc00ce062.webp",
    "https://sanchezgraneros.com.ar/fotos/lavoz/3e719fdb9a7befc0.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/19ccf2d7bfc5b794.webp"
+   "https://sanchezgraneros.com.ar/fotos/lavoz/19ccf2d7bfc5b794.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/e798fc9b23cdf27c.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/1c5846a263e1ed63.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/c484b7c005da5461.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/e6d615b775b5adf8.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/426a4242cab31d0d.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/852bfa5ce32eb275.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/eb2ff16e0544b21f.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/f15dbf290d64125a.webp"
   ],
   "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5688172/rondeau-641-1habt-cocseparada-patio",
-  "calle": "",
+  "calle": "Rondeau 641",
   "lat": -31.424583,
   "lng": -64.177903,
   "video": "",
   "destacada": false,
   "plan": "premium",
-  "parcial": true,
-  "revisar": [
-   "aviso nuevo, faltan fotos"
-  ],
   "fotos_lavoz": [
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-941150c0-f9de-43de-bdbf-8941ecb39e8c.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-cee61b4a-47cb-4002-9a79-a3da45b39ccc.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-a7ceac9e-9bce-4ffe-b142-922429256131.webp"
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-a7ceac9e-9bce-4ffe-b142-922429256131.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-c75cc857-9b86-470c-a0f0-89c9cd011f92.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-17141095-3e23-4da3-ab10-02d9e7fa975f.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-b474b076-1746-4615-b6ca-32c030120783.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-a78c1949-c692-4328-a6c2-14839c6df9b3.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-f5066b3e-a8a8-4503-a8c4-1d1ed518336d.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-23c3ff87-9a46-4446-953f-7a33ed27e7a6.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-9d0fef4f-9e6e-4f45-92c1-632fe77dc15e.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5688172/inmuebles-departamento-alquileres-5688172-b264b686-51eb-4a11-a030-0914057d4b2f.webp"
   ],
   "video_lavoz": "",
   "sin_precio": true,
   "sin_montos": true,
-  "pagina": "propiedad/5688172-departamento-en-alquiler-en-nueva-cordoba.html"
+  "pagina": "propiedad/5688172-departamento-en-alquiler-en-nueva-cordoba-rondeau-641.html"
  },
  {
   "id": "5687673",
