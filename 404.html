@@ -42,7 +42,7 @@
     try {
       const xml = await (await fetch("/sitemap.xml", { cache: "no-cache" })).text();
       const nueva = xml.match(new RegExp("<loc>([^<]*/propiedad/" + m[1] + "-[^<]*)</loc>"));
-      if (nueva) { location.replace(new URL(nueva[1]).pathname); return; }
+      if (nueva) { location.replace(new URL(nueva[1]).pathname + location.search + location.hash); return; }
     } catch (_) { /* sin conexión: se muestra el aviso */ }
   }
   const caja = document.getElementById("caja");
