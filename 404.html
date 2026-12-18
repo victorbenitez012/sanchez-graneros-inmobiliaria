@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- © 2026 Victor Benitez. Todos los derechos reservados. Página de "no encontrada" (GitHub Pages la usa para cualquier dirección que no existe). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página no encontrada | Sanchez Graneros Inmobiliaria</title>
+<link rel="icon" href="/img/logo.png">
+<style>
+  :root{--azul:#0f2a44;--dorado:#c8a45c;--fondo:#f6f4ef;--texto:#1d2430;--gris:#6b7280}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.5;min-height:100vh;display:flex;flex-direction:column}
+  header{background:var(--azul);padding:14px 20px}
+  header a{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+  header img{width:42px;height:42px;border-radius:50%;border:2px solid var(--dorado)}
+  header small{display:block;font-size:.7rem;letter-spacing:.2em;color:var(--dorado)}
+  main{flex:1;display:grid;place-items:center;padding:30px 20px}
+  .caja{background:#fff;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.07);padding:32px 26px;max-width:460px;text-align:center}
+  h1{color:var(--azul);font-size:1.5rem;margin-bottom:10px}
+  p{color:var(--gris);margin-bottom:22px}
+  .botones{display:flex;flex-direction:column;gap:10px}
+  .botones a{display:block;padding:13px 18px;border-radius:10px;font-weight:600;text-decoration:none}
+  .principal{background:var(--dorado);color:#1d2430}
+  .secundario{border:1px solid var(--azul);color:var(--azul)}
+  #cuenta{margin:18px 0 0;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/img/logo.png" alt=""><span><b>SANCHEZ GRANEROS</b><small>INMOBILIARIA</small></span></a></header>
+<main>
+  <div class="caja" id="caja">
+    <h1>Buscando la propiedad…</h1>
+  </div>
+</main>
+<script>
+// Si el link es de una propiedad que sigue publicada pero cambió de nombre (por ejemplo, se le agregó la calle),
+// se busca su número en el mapa del sitio y se va directo a la página nueva. Si no está, se muestra el aviso.
+(async () => {
+  const m = location.pathname.match(/\/propiedad\/(\d{5,})/);
+  if (m) {
+    try {
+      const xml = await (await fetch("/sitemap.xml", { cache: "no-cache" })).text();
+      const nueva = xml.match(new RegExp("<loc>([^<]*/propiedad/" + m[1] + "-[^<]*)</loc>"));
+      if (nueva) { location.replace(new URL(nueva[1]).pathname); return; }
+    } catch (_) { /* sin conexión: se muestra el aviso */ }
+  }
+  const caja = document.getElementById("caja");
+  caja.innerHTML = (m
+      ? "<h1>Esta propiedad ya no está publicada</h1><p>Puede que se haya vendido o alquilado. Mirá las otras propiedades disponibles.</p>"
+      : "<h1>Esta página no existe</h1><p>Puede que el link esté mal copiado o que la página se haya movido.</p>")
+    + '<div class="botones"><a class="principal" href="/#propiedades">Ver todas las propiedades</a>'
+    + '<a class="secundario" href="/">Ir a la página principal</a></div><p id="cuenta"></p>';
+  let s = 10;
+  const cuenta = document.getElementById("cuenta");
+  const tic = () => {
+    if (s === 0) { location.href = "/"; return; }
+    cuenta.textContent = "Te llevamos a la página principal en " + s + " s…";
+    s--; setTimeout(tic, 1000);
+  };
+  tic();
+})();
+</script>
+</body>
+</html>
