@@ -1,5 +1,47 @@
 [
  {
+  "id": "5691206",
+  "titulo": "Peredo 157-1 hábitat-balcón-a metros de Vélez Sarsfield",
+  "operacion": "Alquiler",
+  "tipo": "Departamento",
+  "barrio": "Nueva Córdoba, Córdoba",
+  "precio": "Consultar precio",
+  "dormitorios": 1,
+  "banos": 1,
+  "m2": 45,
+  "descripcion": "SANCHEZ GRANEROS INMOBILIARIA OFRECE EN ALQUILER, DEPARTAMENTO PLENO NUEVA CORDOBA , calle Angelo de peredo 157, EXCELENTE UBICACIÓN, a metros de avenida Vélez Sarsfield , el mismo cuenta con :\n(requisitos y condiciones del alquiler al final de la descripcion)\n-1 HABITACION C/PLACARD\n-Baño en suite\n-COCINA integrada\n-LIVING-COMEDOR\n-BALCON.\nREQUISITOS Y CONDICIONES\nALQUILER a consultar\nEXPEN- a consultar\n-SIN MES DE DEPOSITO\nimpuestos y servicios a cargo del inquilino\nActualizacion trimestral\n-COSTO DEL CONTRATO, 5% del total(a consultar pagadero hasta en 2 veces)\nGARANTIAS (informes de garantes a consultar c/u)\n-OPCION 1\nGARANTIA PROPIETARIA Y 2 RECIBOS DE Sueldos.\nOPCION 2\n4 RECIBOS DE SUELDO\nlos recibos de sueldos deben superar el millón y tener más de un año de antigüedad",
+  "detalles": [
+   "Superficie Total m2: 45",
+   "Cantidad de Dormitorios: 1 Dormitorio",
+   "Cantidad de Baños: 1 Baño"
+  ],
+  "fotos": [
+   "https://sanchezgraneros.com.ar/fotos/lavoz/5e030cd5992d91d1.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/ba912ac87dbfdf19.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/6b356a8f5530597d.webp"
+  ],
+  "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5691206/peredo-157-1-habitat-balcon-a-metros-de-velez-sarsfield",
+  "calle": "",
+  "lat": -31.428042,
+  "lng": -64.191512,
+  "video": "",
+  "destacada": false,
+  "plan": "premium",
+  "parcial": true,
+  "revisar": [
+   "aviso nuevo, faltan fotos"
+  ],
+  "fotos_lavoz": [
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-9b7716a2-77da-4821-9e9a-3ec627dc1e30.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-3644a640-16d0-4eeb-a5f7-1b18ae9b20d3.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-609c1f86-85f7-46b7-81a1-f32798265f79.webp"
+  ],
+  "video_lavoz": "",
+  "sin_precio": true,
+  "sin_montos": true,
+  "pagina": "propiedad/5691206-departamento-en-alquiler-en-nueva-cordoba.html"
+ },
+ {
   "id": "5691031",
   "titulo": "Pje Carlucci 16-1 habit-livig-comedor-cocina",
   "operacion": "Alquiler",
