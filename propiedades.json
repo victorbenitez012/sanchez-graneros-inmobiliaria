@@ -11,35 +11,54 @@
   "m2": 45,
   "descripcion": "SANCHEZ GRANEROS INMOBILIARIA OFRECE EN ALQUILER, DEPARTAMENTO PLENO NUEVA CORDOBA , calle Angelo de peredo 157, EXCELENTE UBICACIÓN, a metros de avenida Vélez Sarsfield , el mismo cuenta con :\n(requisitos y condiciones del alquiler al final de la descripcion)\n-1 HABITACION C/PLACARD\n-Baño en suite\n-COCINA integrada\n-LIVING-COMEDOR\n-BALCON.\nREQUISITOS Y CONDICIONES\nALQUILER a consultar\nEXPEN- a consultar\n-SIN MES DE DEPOSITO\nimpuestos y servicios a cargo del inquilino\nActualizacion trimestral\n-COSTO DEL CONTRATO, 5% del total(a consultar pagadero hasta en 2 veces)\nGARANTIAS (informes de garantes a consultar c/u)\n-OPCION 1\nGARANTIA PROPIETARIA Y 2 RECIBOS DE Sueldos.\nOPCION 2\n4 RECIBOS DE SUELDO\nlos recibos de sueldos deben superar el millón y tener más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 45",
+   "Antigüedad: 15 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Condición de Inmueble: Excelente",
+   "Orientación: Contrafrente",
+   "Piso Número: 6",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/5e030cd5992d91d1.webp",
    "https://sanchezgraneros.com.ar/fotos/lavoz/ba912ac87dbfdf19.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/6b356a8f5530597d.webp"
+   "https://sanchezgraneros.com.ar/fotos/lavoz/6b356a8f5530597d.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/01e1c2b6ef3a3a77.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/545e2f7d025ffd32.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/b7f25e286ffe61b3.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/5b6667410663a54f.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/15817ad76be362bb.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/797f0071095b6edb.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/74605f7ee06aa6db.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/1b163675447e04de.webp"
   ],
   "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5691206/peredo-157-1-habitat-balcon-a-metros-de-velez-sarsfield",
-  "calle": "",
+  "calle": "Angelo De Peredo 157",
   "lat": -31.428042,
   "lng": -64.191512,
   "video": "",
   "destacada": false,
   "plan": "premium",
-  "parcial": true,
-  "revisar": [
-   "aviso nuevo, faltan fotos"
-  ],
   "fotos_lavoz": [
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-9b7716a2-77da-4821-9e9a-3ec627dc1e30.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-3644a640-16d0-4eeb-a5f7-1b18ae9b20d3.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-609c1f86-85f7-46b7-81a1-f32798265f79.webp"
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-609c1f86-85f7-46b7-81a1-f32798265f79.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-9b5799b4-8ecc-45e0-90b9-2c29112d5438.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-f707379d-b44f-4afe-ac26-0aa3bcc6129b.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-c8de549b-a20b-43a6-8866-078ab073188a.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-bc44dd3c-7ee4-4ca5-a2e4-bfae6aacb3a5.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-456f4245-10c2-43a3-b4b9-130ed8089ab9.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-aff7cd93-77ca-4cf8-8364-03d031a0d68d.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-e408b538-dd26-48f0-a0de-1aaad5ee04b9.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691206/inmuebles-departamento-alquileres-5691206-06dc3f0f-d6e7-4ca7-940f-1c1582f7fdbd.webp"
   ],
   "video_lavoz": "",
   "sin_precio": true,
   "sin_montos": true,
-  "pagina": "propiedad/5691206-departamento-en-alquiler-en-nueva-cordoba.html"
+  "pagina": "propiedad/5691206-departamento-en-alquiler-en-nueva-cordoba-angelo-de-peredo-157.html"
  },
  {
   "id": "5691031",
@@ -53,35 +72,51 @@
   "m2": 40,
   "descripcion": "SANCHEZ GRANEROS INMOBILIARIA\nofrece en alquiler un amplio departamento de 1 habitacio , balcón,living separado, como la cocina piso 4, frente, ubicado sobre Pasaje Carlucci 16, esquina Ituzaingó (encontrará los requisitos al final de la descripción)\nDescripción\n. 1Habitacion c/ Placard e interiores\n. Cocina separada\n. Living\n.comedor\n.1 Baño completo\n. balcón\n. Conexión a lavarropas\nCondiciones y requisitos\nAlquiler a consultar\nExp a consultar\nActualización trimestral por IPC\nImpuestos y servicios a cargo del inquilino\nContrato por 2 años\nCosto del contrato 5% del total (a consultar)en pagadero hasta en dos veces\nGarantías\nOpción 1:\ngarantía propietaria más dos recibos de sueldos\nOpción 2:\n4 recibos de sueldo\nEn ambos casos los recibos deben superar el millón y contar con más de un año de antigüedad",
   "detalles": [
+   "Tipo de Departamento: Departamento",
    "Superficie Total m2: 40",
+   "Antigüedad: 20 años",
+   "Forma de Pago: Contado",
    "Cantidad de Dormitorios: 1 Dormitorio",
-   "Cantidad de Baños: 1 Baño"
+   "Cantidad de Baños: 1 Baño",
+   "Cantidad de Plantas: 1 Planta",
+   "Condición de Inmueble: Excelente",
+   "Orientación: Frente",
+   "Piso Número: 4",
+   "Propiedad Ocupada: No"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/4cdabcac610c00c3.webp",
    "https://sanchezgraneros.com.ar/fotos/lavoz/932494118611d392.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/d30b239323a3325a.webp"
+   "https://sanchezgraneros.com.ar/fotos/lavoz/d30b239323a3325a.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/64b0cd60ce7d16f0.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/da5f436129e2a8e0.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/f2e9026e50e98c00.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/fcbb200001fce29a.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/34b76dc74c909fe5.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/ab535e61b05ce6d9.webp"
   ],
   "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/departamento/5691031/pje-carlucci-16-1-habit-livig-comedor-cocina",
-  "calle": "",
+  "calle": "Pje Carlucci 16",
   "lat": -31.429578,
   "lng": -64.189625,
   "video": "",
   "destacada": false,
   "plan": "premium",
-  "parcial": true,
-  "revisar": [
-   "aviso nuevo, faltan fotos"
-  ],
   "fotos_lavoz": [
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-5c97a42b-514e-4393-a5af-40489db7baf8.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-8a6b4b83-2d1d-429c-b772-5819c2fe0ab2.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-adf8bae8-563f-45cb-bc1b-0f0f8b24abc9.webp"
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-adf8bae8-563f-45cb-bc1b-0f0f8b24abc9.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-e79cabe1-3924-4250-9798-40cc20966913.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-b2682b07-9929-481f-a658-532da8ba27a7.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-4d4184d8-bfcd-471a-b7c7-a65bf410e4d9.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-4fe26ddb-04a6-4079-b175-3782f87d4d3a.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-672bbc58-d8a0-445a-a201-300ad5628abb.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5691031/inmuebles-departamento-alquileres-5691031-3a1e2a06-2b6d-4500-adb0-90fad5cf5a76.webp"
   ],
   "video_lavoz": "",
   "sin_precio": true,
   "sin_montos": true,
-  "pagina": "propiedad/5691031-departamento-en-alquiler-en-nueva-cordoba.html"
+  "pagina": "propiedad/5691031-departamento-en-alquiler-en-nueva-cordoba-pje-carlucci-16.html"
  },
  {
   "id": "5690835",
@@ -96,34 +131,44 @@
   "descripcion": "Ofrecemos en alquiler un local comercial ubicado en Barrio Alberdi, sobre calle San José de Calasanz 280, a metros de Av. Duarte Quirós. Emplazado en plena zona de Tribunales, un sector consolidado con alto tránsito peatonal y vehicular diario.\nCaracterísticas principales:\n• Superficie: 30 m² cubiertos\n• Frente: Vidriera a la calle que ofrece excelente visibilidad comercial.\n• Cocina separada\n• Sanitario: baño independiente\nUbicación Estratégica: Su cercanía inmediata al Palacio de Justicia lo convierte en un punto ideal para estudios profesionales, oficinas de servicios, atención al público o comercios de cercanía.\nPara coordinar una visita, envíenos su consulta.\nAlquiler a consultar\nExpensas a consultar aprox\nContrato por 2 años\nActualización trimestral por IPC\nSin mes de depósito\nImpuestos y servicios a cargo del inquilino\nCosto del contrato, 5% del total del mismo (a consultar pagadero hasta en 2 veces)\nRequisitos\nOpción 1\n1 Garantía propietaria más 2 recibos de sueldo\nOpción 2\n4 recibos de sueldo\nEn ambos casos los recibos debían superar el millón y tener más de 1 año de antigüedad",
   "detalles": [
    "Superficie Total m2: 30",
+   "Antigüedad: 15 años",
+   "Forma de Pago: Contado",
    "Cantidad de Baños: 1 Baño"
   ],
   "fotos": [
    "https://sanchezgraneros.com.ar/fotos/lavoz/b5931c3121d5937b.webp",
    "https://sanchezgraneros.com.ar/fotos/lavoz/da88f0b8d6fe2c43.webp",
-   "https://sanchezgraneros.com.ar/fotos/lavoz/7ea239143a8859a1.webp"
+   "https://sanchezgraneros.com.ar/fotos/lavoz/7ea239143a8859a1.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/46f86c5ebf1ee22e.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/d7b18b39adbf82ca.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/fd5333ae21629c0b.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/c2d78903495c82db.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/d3700aa5645a65e5.webp",
+   "https://sanchezgraneros.com.ar/fotos/lavoz/ed75dfdda76ffb9f.webp"
   ],
   "aviso": "https://clasificados.lavoz.com.ar/avisos/inmuebles/local/5690835/calazans-280-local-30m2-cocinano-gastronomia",
-  "calle": "",
+  "calle": "Calasanz 280",
   "lat": -31.415645,
   "lng": -64.197438,
   "video": "",
   "destacada": false,
   "plan": "premium",
-  "parcial": true,
-  "revisar": [
-   "aviso nuevo, faltan fotos"
-  ],
   "fotos_lavoz": [
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-1dbc504a-279a-4a79-809a-6f74c67c3fc9.webp",
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-46c40e67-7361-4605-a035-7a7367feed40.webp",
-   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-b76035e5-9e70-455f-9bba-6d86472b1981.webp"
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-b76035e5-9e70-455f-9bba-6d86472b1981.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-4431f5f4-3654-4a65-9c69-df97fc375aff.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-1a548d16-005a-4289-be12-952d24b30be5.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-696fb11b-8ec6-428d-b4f9-6b41332c92db.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-11708f7b-2660-46e4-8452-f3ddc8756ffc.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-c2925f48-2adc-4abf-bd66-50f7fa854639.webp",
+   "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_local/5690835/inmuebles-local-alquileres-5690835-0d79fcfb-2a2e-4779-815c-26d5b7a13d56.webp"
   ],
   "video_lavoz": "",
-  "posible_duplicado": "5625272",
+  "posible_duplicado": "5645034",
   "sin_precio": true,
   "sin_montos": true,
-  "pagina": "propiedad/5690835-local-en-alquiler-en-alberdi.html"
+  "pagina": "propiedad/5690835-local-en-alquiler-en-alberdi-calasanz-280.html"
  },
  {
   "id": "5688362",
@@ -1093,6 +1138,7 @@
    "https://cdncla.lavoz.com.ar/resizeImage/800x450/avisos/aviso_departamento/5645034/inmuebles-departamento-alquileres-5645034-d2650cb0-140c-4cc5-b16c-5f429a626a2c.webp"
   ],
   "video_lavoz": "",
+  "posible_duplicado": "5690835",
   "sin_precio": true,
   "sin_montos": true,
   "pagina": "propiedad/5645034-departamento-en-alquiler-en-alberdi-calasanz-280.html"
